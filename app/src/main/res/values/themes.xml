@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.FitGo" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:colorAccent">#376CF5</item>
+        <item name="android:navigationBarColor">#F7F9FC</item>
+        <item name="android:statusBarColor">#F7F9FC</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
