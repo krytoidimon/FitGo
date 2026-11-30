@@ -1,3 +1,4 @@
+// FitGo main screen activity
 package com.example.fitgo
 
 import android.os.Bundle
